@@ -1,0 +1,25 @@
+#include <iostream>
+
+using namespace std;
+
+int main()
+{
+	long int a[100],i,j,n,k;
+	int r=0;
+	cin>>n>>k;
+	for(i=0;i<n;i++)
+	cin>>a[i];
+	for(i=0;i<n;i++)
+		for(j=0;j<n;j++)
+    		{
+        	if(i==j)
+        	continue;
+        	if(a[j]>=(a[i]-k) && a[j]<=(a[i]+k))
+        		{
+            	r++;
+            	break;
+            	}
+    		}
+     cout<<r;
+  	return 0;
+}
